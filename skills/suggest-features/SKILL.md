@@ -39,14 +39,21 @@ narrows the ideas; an area named in the focus overrides the even spread.
    across the areas unless the focus says otherwise. Prefer ideas that reuse
    existing data and patterns. Each idea is something the code does not do
    yet; check the code when unsure. When an idea conflicts with a constraint,
-   name the conflict next to the idea.
+   note the conflict for step 4.
 
-4. **Present the list in chat**, numbered. For each feature:
-   - **Title**: imperative, issue-ready, in the project's terms
-   - **Area**
-   - **Why it matters**: one sentence tied to a goal
-   - **Rough effort**: low / medium / high
+4. **Present the list in chat as one markdown table**, a row per feature in
+   rank order, with these columns:
+
+   | # | Feature | Area | Why it matters | Effort | Builds on |
+   | --- | --- | --- | --- | --- | --- |
+
+   - **Feature**: imperative, issue-ready title in the project's terms
+   - **Why it matters**: one short sentence tied to a goal
+   - **Effort**: low / medium / high
    - **Builds on**: the existing feature, data or file it reuses
+
+   Keep every cell to one line so the table stays scannable. Put duplicate
+   notes and constraint conflicts in a short list under the table.
 
 5. **Ask which features to file**, then wait for the answer.
    - With `AskUserQuestion` available: split the features across at most 4
