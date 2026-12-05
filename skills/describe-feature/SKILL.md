@@ -10,7 +10,7 @@ Turn the user's feature idea and the conversation so far into a GitHub Issue dra
 
 ## Process
 
-1. **Read context.** Read the project's glossary and product docs if they exist (for example `CONTEXT.md`, `docs/`, or `README.md`). Done when the title and wording use the project's own terms.
+1. **Read context.** Read the project's glossary and product docs if they exist (for example `GLOSSARY.md`, `docs/`, or `README.md`). Done when the title and wording use the project's own terms.
 2. **Pick one feature.** Describe it from the user's perspective, in plain language, as outcomes rather than technical design. If the idea holds several features, draft the core one and list the others below the draft as candidates for their own `/describe-feature` runs.
 3. **Write the draft** with the template below. Every acceptance criterion is a user-visible behavior someone could observe and test. Every statement traces back to the user or the context; a gap that would change the feature goes under Open Questions.
 4. **Return the draft** as raw markdown in a fenced `markdown` block, ready to paste into GitHub. Stop there.
