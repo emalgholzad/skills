@@ -47,7 +47,11 @@ narrows the ideas; an area named in the focus overrides the even spread.
    | # | Feature | Area | Why it matters | Effort | Builds on |
    | --- | --- | --- | --- | --- | --- |
 
-   - **Feature**: imperative, issue-ready title in the project's terms
+   - **Feature**: issue-ready title in the project's terms, written as
+     `<Feature area>: <imperative title>`. The prefix names the product
+     feature the idea touches, in the project's own words (for example
+     `Portal Invitation: Offer a QR code for the guest link`). It is narrower
+     than the Area column, which names the user-facing part of the product.
    - **Why it matters**: one short sentence tied to a goal
    - **Effort**: low / medium / high
    - **Builds on**: the existing feature, data or file it reuses
@@ -78,6 +82,8 @@ narrows the ideas; an area named in the focus overrides the even spread.
      follow its issue-tracker doc. Add `enhancement` and an area label when
      they exist. Triage outcomes such as `ready-for-agent` or
      `ready-for-human` stay with the maintainer.
+   - **Title**: the Feature title from the table, keeping its
+     `<Feature area>: ` prefix.
    - **Body**: the template below, passed with
      `gh issue create --title "..." --body "$(cat <<'EOF' ... EOF)"`.
    - Create one issue per chosen feature. Done when every chosen feature has
