@@ -25,6 +25,43 @@ Get the latest versions:
 npx skills update
 ```
 
+## Requirements
+
+All skills need:
+
+- [Claude Code](https://claude.com/claude-code) or [Codex](https://developers.openai.com/codex).
+- [Node.js](https://nodejs.org), for the `npx skills` installer.
+- [`git`](https://git-scm.com), with a repository that has a GitHub remote.
+- The [GitHub CLI](https://cli.github.com) (`gh`), signed in with `gh auth login`.
+  Skills that open PRs or issues need `repo` access.
+
+Per skill:
+
+| Skill | Also needs |
+| --- | --- |
+| [`product-discovery`](skills/product-discovery/SKILL.md) | The `research` skill from [Matt Pocock's skills](https://github.com/mattpocock/skills), and web search access. Without `research`, the skill falls back to plain web search. |
+| [`suggest-features`](skills/suggest-features/SKILL.md) | A project with docs or code to read. No other skill needed. |
+| [`grill-one-by-one`](skills/grill-one-by-one/SKILL.md) | The `AskUserQuestion` tool (Claude Code). |
+| [`pr-babysit`](skills/pr-babysit/SKILL.md) | A PR with CI checks on GitHub. |
+| [`ship-pr`](skills/ship-pr/SKILL.md), [`describe-feature`](skills/describe-feature/SKILL.md), [`comment-cleaner`](skills/comment-cleaner/SKILL.md) | Nothing beyond the list above. |
+
+Several skills also use `AskUserQuestion` for choices when it is available, and
+fall back to plain chat questions when it is not.
+
+### Matt Pocock's skills
+
+Install them before using `product-discovery`:
+
+```bash
+npx skills add mattpocock/skills
+```
+
+Or only the one it uses:
+
+```bash
+npx skills add mattpocock/skills --skill research
+```
+
 ## Skills
 
 | Skill | What it does |
@@ -33,6 +70,7 @@ npx skills update
 | [`pr-babysit`](skills/pr-babysit/SKILL.md) | Watch a PR until CI is green and conflict-free, fixing failures on the way. |
 | [`describe-feature`](skills/describe-feature/SKILL.md) | Turn a feature idea into a short GitHub issue draft. |
 | [`suggest-features`](skills/suggest-features/SKILL.md) | Propose the most valuable next features for a project and file the ones you pick as GitHub issues. |
+| [`product-discovery`](skills/product-discovery/SKILL.md) | Research competitors' similar tools, compare them with your project, and propose the most valuable gaps as GitHub issues you pick. |
 | [`comment-cleaner`](skills/comment-cleaner/SKILL.md) | Audit comments, refactor away the workarounds they hide, and move real knowledge into tests or ADRs. |
 | [`grill-one-by-one`](skills/grill-one-by-one/SKILL.md) | Interview you one question at a time, in Simplified Technical English. |
 
