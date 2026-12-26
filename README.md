@@ -43,6 +43,7 @@ Per skill:
 | [`suggest-features`](skills/suggest-features/SKILL.md) | A project with docs or code to read. No other skill needed. |
 | [`grill-one-by-one`](skills/grill-one-by-one/SKILL.md) | The `AskUserQuestion` tool (Claude Code). |
 | [`pr-babysit`](skills/pr-babysit/SKILL.md) | A PR with CI checks on GitHub. |
+| [`pr-preview-test`](skills/pr-preview-test/SKILL.md) | A PR with a Vercel preview, and a browser the agent can control, such as the browser pane in the Claude desktop app. The [Vercel CLI](https://vercel.com/docs/cli) is optional: it helps to check whether the preview uses production data. |
 | [`ship-pr`](skills/ship-pr/SKILL.md), [`describe-feature`](skills/describe-feature/SKILL.md), [`comment-cleaner`](skills/comment-cleaner/SKILL.md) | Nothing beyond the list above. |
 
 Several skills also use `AskUserQuestion` for choices when it is available, and
@@ -68,6 +69,7 @@ npx skills add mattpocock/skills --skill research
 | --- | --- |
 | [`ship-pr`](skills/ship-pr/SKILL.md) | Commit the current diff on a new branch, push, and open a PR. |
 | [`pr-babysit`](skills/pr-babysit/SKILL.md) | Watch a PR until CI is green and conflict-free, fixing failures on the way. |
+| [`pr-preview-test`](skills/pr-preview-test/SKILL.md) | Click through a PR's Vercel preview in the browser, check that the change works, and report what passed and failed. |
 | [`describe-feature`](skills/describe-feature/SKILL.md) | Turn a feature idea into a short GitHub issue draft. |
 | [`suggest-features`](skills/suggest-features/SKILL.md) | Propose the most valuable next features for a project and file the ones you pick as GitHub issues. |
 | [`product-discovery`](skills/product-discovery/SKILL.md) | Research competitors' similar tools, compare them with your project, and propose the most valuable gaps as GitHub issues you pick. |
