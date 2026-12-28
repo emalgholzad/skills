@@ -15,7 +15,7 @@ npx skills add emalgholzad/skills
 Install one skill, or install globally for all your projects:
 
 ```bash
-npx skills add emalgholzad/skills --skill ship-pr
+npx skills add emalgholzad/skills --skill to-pr
 npx skills add emalgholzad/skills -g
 ```
 
@@ -44,7 +44,7 @@ Per skill:
 | [`grill-one-by-one`](skills/grill-one-by-one/SKILL.md) | The `AskUserQuestion` tool (Claude Code). |
 | [`pr-babysit`](skills/pr-babysit/SKILL.md) | A PR with CI checks on GitHub. |
 | [`pr-preview-test`](skills/pr-preview-test/SKILL.md) | A PR with a Vercel preview, and a browser the agent can control, such as the browser pane in the Claude desktop app. The [Vercel CLI](https://vercel.com/docs/cli) is optional: it helps to check whether the preview uses production data. |
-| [`ship-pr`](skills/ship-pr/SKILL.md), [`describe-feature`](skills/describe-feature/SKILL.md), [`comment-cleaner`](skills/comment-cleaner/SKILL.md) | Nothing beyond the list above. |
+| [`to-pr`](skills/to-pr/SKILL.md), [`describe-feature`](skills/describe-feature/SKILL.md), [`comment-cleaner`](skills/comment-cleaner/SKILL.md) | Nothing beyond the list above. |
 
 Several skills also use `AskUserQuestion` for choices when it is available, and
 fall back to plain chat questions when it is not.
@@ -67,7 +67,7 @@ npx skills add mattpocock/skills --skill research
 
 | Skill | What it does |
 | --- | --- |
-| [`ship-pr`](skills/ship-pr/SKILL.md) | Commit the current diff on a new branch, push, and open a PR. |
+| [`to-pr`](skills/to-pr/SKILL.md) | Commit the current diff on a new branch, push, and open a PR. |
 | [`pr-babysit`](skills/pr-babysit/SKILL.md) | Watch a PR until CI is green and conflict-free, fixing failures on the way. |
 | [`pr-preview-test`](skills/pr-preview-test/SKILL.md) | Click through a PR's Vercel preview in the browser, check that the change works, and report what passed and failed. |
 | [`describe-feature`](skills/describe-feature/SKILL.md) | Turn a feature idea into a short GitHub issue draft. |
