@@ -1,9 +1,9 @@
 ---
-name: ship-pr
-description: Branch off the default branch, commit the current diff, push it, open a GitHub PR, and hand back the PR link. Use when the user says "ship this", "open a PR", "push this to GitHub", "create a branch and PR", or /ship-pr.
+name: to-pr
+description: Branch off the default branch, commit the current diff, push it, open a GitHub PR, and hand back the PR link. Use when the user says "ship this", "open a PR", "push this to GitHub", "create a branch and PR", or /to-pr.
 ---
 
-# Ship PR
+# To PR
 
 Turn whatever changed in this working tree into a pushed branch and an open
 GitHub PR against the default branch, then report the PR URL back to the user.
