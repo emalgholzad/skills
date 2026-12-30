@@ -39,6 +39,7 @@ Per skill:
 
 | Skill | Also needs |
 | --- | --- |
+| [`spec-issue`](skills/spec-issue/SKILL.md) | The `grill-with-docs`, `grilling`, `domain-modeling`, `to-spec`, and `to-tickets` skills from [Matt Pocock's skills](https://github.com/mattpocock/skills), GitHub Issues with sub-issues, and a `ready-for-agent` label. A single `GLOSSARY.md` and `docs/adr/` layout. Running several issues at once needs subagents. |
 | [`product-discovery`](skills/product-discovery/SKILL.md) | The `research` skill from [Matt Pocock's skills](https://github.com/mattpocock/skills), and web search access. Without `research`, the skill falls back to plain web search. |
 | [`suggest-features`](skills/suggest-features/SKILL.md) | A project with docs or code to read. No other skill needed. |
 | [`grill-one-by-one`](skills/grill-one-by-one/SKILL.md) | The `AskUserQuestion` tool (Claude Code). |
@@ -51,22 +52,26 @@ fall back to plain chat questions when it is not.
 
 ### Matt Pocock's skills
 
-Install them before using `product-discovery`:
+Install them before using `spec-issue` or `product-discovery`:
 
 ```bash
 npx skills add mattpocock/skills
 ```
 
-Or only the one it uses:
+For `product-discovery` alone, install only the one it uses:
 
 ```bash
 npx skills add mattpocock/skills --skill research
 ```
 
+`spec-issue` works without further setup. Run `/setup-matt-pocock-skills` in a
+repository if it uses its own label names or rules for labelling tickets.
+
 ## Skills
 
 | Skill | What it does |
 | --- | --- |
+| [`spec-issue`](skills/spec-issue/SKILL.md) | Autonomously turn GitHub issues into specs and linked implementation tickets. Requires Matt Pocock's planning skills. |
 | [`to-pr`](skills/to-pr/SKILL.md) | Commit the current diff on a new branch, push, and open a PR. |
 | [`pr-babysit`](skills/pr-babysit/SKILL.md) | Watch a PR until CI is green and conflict-free, fixing failures on the way. |
 | [`pr-preview-test`](skills/pr-preview-test/SKILL.md) | Click through a PR's Vercel preview in the browser, check that the change works, and report what passed and failed. |
