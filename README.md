@@ -39,6 +39,7 @@ Per skill:
 
 | Skill | Also needs |
 | --- | --- |
+| [`spec-issue`](skills/spec-issue/SKILL.md) | Matt Pocock's `grill-with-docs`, `grilling`, `domain-modeling`, `to-spec`, and `to-tickets` skills, and a configured GitHub issue workflow. |
 | [`product-discovery`](skills/product-discovery/SKILL.md) | The `research` skill from [Matt Pocock's skills](https://github.com/mattpocock/skills), and web search access. Without `research`, the skill falls back to plain web search. |
 | [`suggest-features`](skills/suggest-features/SKILL.md) | A project with docs or code to read. No other skill needed. |
 | [`grill-one-by-one`](skills/grill-one-by-one/SKILL.md) | The `AskUserQuestion` tool (Claude Code). |
@@ -67,6 +68,7 @@ npx skills add mattpocock/skills --skill research
 
 | Skill | What it does |
 | --- | --- |
+| [`spec-issue`](skills/spec-issue/SKILL.md) | Autonomously turn GitHub issues into specs and linked implementation tickets. Requires the Matt Pocock planning skills and a configured GitHub issue workflow. |
 | [`to-pr`](skills/to-pr/SKILL.md) | Commit the current diff on a new branch, push, and open a PR. |
 | [`pr-babysit`](skills/pr-babysit/SKILL.md) | Watch a PR until CI is green and conflict-free, fixing failures on the way. |
 | [`pr-preview-test`](skills/pr-preview-test/SKILL.md) | Click through a PR's Vercel preview in the browser, check that the change works, and report what passed and failed. |
